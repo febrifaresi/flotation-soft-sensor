@@ -2,7 +2,7 @@
 
 **An honest soft sensor for iron-ore flotation: the leaderboard R² 0.92 collapses below a naive baseline once time and lab delay are respected.**
 
-[**Live control-room app**](https://flotation-soft-sensor.streamlit.app) · [Deck (PDF)](deck/) · [Notebooks](notebooks/)
+[**Live control-room app**](https://flotation-soft-sensor.streamlit.app) · [Deck (PDF)](deck/How%20far%20ahead%20can%20a%20flotation%20plant%20see%20its%20silica.pdf) · [Notebooks](notebooks/)
 
 ![Leakage audit](reports/figures/fig2_leakage_audit.png)
 
