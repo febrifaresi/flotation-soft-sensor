@@ -1,0 +1,9 @@
+data/bronze/
+data/silver/
+data/gold/
+data/raw/*.zip
+data/raw/*.csv
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.pytest_cache/
