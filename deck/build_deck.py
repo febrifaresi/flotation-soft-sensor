@@ -26,7 +26,7 @@ H = pd.read_parquet(ROOT / "data" / "silver" / "hourly.parquet")
 
 ASSET = {"quality": "/_blob/8abfdf3f345245e2ea820a39e2c4d395", "skill": "/_blob/9a57c929b07bedf50d63ab13b56dde37",
          "replay": "/_blob/53748bc23357885099003c197a00204c", "alarms": "/_blob/378360d48226a9240258d4720694a6a3",
-         "drift": "/_blob/6838ba4b5aa6639a4767a6def9475f25", "app": "/_blob/7c24771b5d64beefeab90271290ec0a9"}
+         "drift": "/_blob/6838ba4b5aa6639a4767a6def9475f25", "app": "/_blob/74a6605fd30efcc2e532290e6bb94715"}
 
 LIGHT, PANEL, INK, SOFT, MUTED, RULE = "#F4F3EF", "#FBFAF7", "#16191D", "#454D57", "#5F6770", "#D9D7D0"
 DARK, ONDARK, ONDARK2, CARD_D = "#16191D", "#EEF0F2", "#B4BEC8", "#232830"
@@ -247,12 +247,12 @@ slides["app"] = f"""<section id="app" class="light">
 <p class="eyebrow">The product</p>
 <h2>A control-room replay, May to September, hour by hour</h2>
 <div class="imgrow">
-<img src="{ASSET['app']}" alt="Screenshot of the Streamlit control-room app on 4 August 2017 at 06:00: four tiles show the newest lab result 3.84 percent, nowcast 3.03 percent, a three-hour forecast of 2.58 percent and status Off-spec likely; below, a forecast fan chart and a drift monitor bar chart" style="width:840px;height:678px;object-fit:contain;border:1px solid {RULE}">
-<div class="sidecol" style="width:780px">
+<img src="{ASSET['app']}" alt="Screenshot of the Streamlit app laid out as an engineering drawing sheet: the question as a headline, a title block, a revision table where Rev A R-squared 0.92 is struck through as superseded by leakage, Rev B minus 0.25 and Rev C plus 8 and plus 24 percent, a row of six sheet tabs, and instrument faceplates tagged AI 301, AY 301, AY 302 and AAH 301 showing 3.84, 3.03 and 2.58 percent silica and Off-spec likely" style="width:860px;height:670px;object-fit:contain;border:1px solid {RULE}">
+<div class="sidecol" style="width:756px">
+<div class="feat"><h3>Laid out as a drawing set</h3><p class="small">A revision table tells the story; six sheets hold the evidence; faceplates carry ISA instrument tags.</p></div>
 <div class="feat"><h3>Forecasts from the saved models</h3><p class="small">Each hour is served by the release that was in service then, loaded from its file, not looked up.</p></div>
 <div class="feat"><h3>Status against spec</h3><p class="small">In spec, watch or off-spec likely, from the forecast and its 80% band.</p></div>
 <div class="feat"><h3>Drift and health</h3><p class="small">PSI of inputs over 7 days against the training data; 7-day RMSE and band hit rate against the baseline.</p></div>
-<div class="feat"><h3>The evidence</h3><p class="small">Tabs for the leakage audit, benchmark, alarms and drift.</p></div>
 </div>
 </div>
 <aside>The app is built the way a plant would run it: pick an hour, see what the model knew, what it said, and what the lab reported afterwards. Live link on the last slide.</aside>
