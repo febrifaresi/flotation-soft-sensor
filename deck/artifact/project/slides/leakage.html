@@ -1,0 +1,24 @@
+<section id="leakage" class="light">
+<p class="eyebrow">Finding 1 · the leakage audit</p>
+<h2>Same data, same algorithm: R² from 0.92 to below zero</h2>
+<p class="legend"><span class="sw" style="background:#f47230"></span>Random split &nbsp;&nbsp;&nbsp; <span class="sw" style="background:#257de0"></span>Split in time: train March–June, test July–September</p>
+<div class="lchart">
+<div class="lrow"><p class="bname"><b>A</b>&nbsp; 20-s rows, with % iron concentrate</p>
+<div class="ltrack"><div class="bar" style="position:absolute;left:270px;top:0;width:712px;background:#f47230"></div><p class="bval" style="position:absolute;left:994px;top:4px">0.92</p></div></div>
+<div class="lrow"><p class="bname"><b>B</b>&nbsp; 20-s rows</p>
+<div class="ltrack"><div class="bar" style="position:absolute;left:270px;top:0;width:548px;background:#f47230"></div><p class="bval" style="position:absolute;left:829px;top:4px">0.71</p></div></div>
+<div class="lrow"><p class="bname"><b>D</b>&nbsp; hourly, process only</p>
+<div class="ltrack"><div class="bar" style="position:absolute;left:270px;top:0;width:231px;background:#f47230"></div><p class="bval" style="position:absolute;left:512px;top:4px">0.30</p></div></div>
+<div class="lrow"><p class="bname"><b>C</b>&nbsp; 20-s rows</p>
+<div class="ltrack"><div class="bar" style="position:absolute;left:223px;top:0;width:47px;background:#257de0"></div><p class="bval" style="position:absolute;left:131px;top:4px;width:80px;text-align:right">−0.06</p></div></div>
+<div class="lrow"><p class="bname"><b>E</b>&nbsp; hourly, process only</p>
+<div class="ltrack"><div class="bar" style="position:absolute;left:80px;top:0;width:189px;background:#257de0"></div><p class="bval" style="position:absolute;left:-12px;top:4px;width:80px;text-align:right">−0.25</p></div></div>
+<div class="lrow"><p class="bname"><b>F</b>&nbsp; hourly, process + known lab results</p>
+<div class="ltrack"><div class="bar" style="position:absolute;left:270px;top:0;width:286px;background:#257de0"></div><p class="bval" style="position:absolute;left:567px;top:4px">0.37</p></div></div>
+<div style="position:absolute;left:830px;top:0;width:2px;height:408px;background:#16191D"></div>
+<div style="position:absolute;left:1067px;top:0;width:0;height:408px;border-left:3px dotted #8A8A8A"></div>
+<p class="lbl small" style="left:1077px;top:416px;color:#5F6770">repeating the last lab result: R² 0.31</p>
+</div>
+<p class="small" style="margin-top:72px;max-width:1500px">Two things make the 0.92: the iron assay comes from the same lab sample as the target, and 180 twenty-second rows share one hourly lab value, so a random split shows the model the answer.</p>
+<aside>Gradient boosting each time; only the rows, inputs and split change. Notice C and E: the same process sensors, honestly tested, are worse than predicting the training average. F adds known lab results and gets back to roughly where the last lab result already is.</aside>
+</section>

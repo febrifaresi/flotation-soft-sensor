@@ -1,0 +1,20 @@
+{
+ "lab_features": [
+  "si_last",
+  "si_mean6",
+  "si_mean24",
+  "si_trend3",
+  "si_last_age"
+ ],
+ "core_features": [
+  "amina_mean",
+  "starch_mean",
+  "pulp_ph_mean",
+  "pulp_density_mean",
+  "pulp_flow_mean",
+  "air_mean_all",
+  "level_mean_all",
+  "si_feed",
+  "fe_feed"
+ ]
+}

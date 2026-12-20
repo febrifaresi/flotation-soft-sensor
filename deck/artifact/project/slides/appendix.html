@@ -1,0 +1,14 @@
+<section id="appendix" class="light">
+<p class="eyebrow">Appendix</p>
+<h2>Method in one table</h2>
+<table class="tbl">
+<tr><th>Step</th><th>Method</th><th>Result</th></tr>
+<tr><td>Cleaning</td><td>Duplicates, frozen hours, gap; interpolated and held silica removed as targets</td><td>3,408 usable hours</td></tr>
+<tr><td>Leakage audit</td><td>Gradient boosting; 20-s vs hourly rows; random vs time split (cut 1 Jul)</td><td>R² 0.92 → −0.25</td></tr>
+<tr><td>Benchmark</td><td>Rolling origin, 5 monthly blocks, purge 12 h + horizon; ridge and gradient boosting</td><td>Skill +8% now, +24% at 6 h</td></tr>
+<tr><td>Intervals</td><td>Split-conformal, last 21 days of each training window</td><td>80%–82% inside the 80% band</td></tr>
+<tr><td>Alarms</td><td>Threshold at a 10% false-alarm rate; onsets = first off-spec hour</td><td>~1 in 5 onsets 2–3 h ahead</td></tr>
+<tr><td>Drift</td><td>Monthly correlation and ridge; PSI vs March–April</td><td>|r| ≤ 0.36; signs flip</td></tr>
+</table>
+<aside>Each number here is read from the result files the pipeline writes; the deck is generated from them.</aside>
+</section>

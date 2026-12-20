@@ -1,0 +1,73 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-20T00:53:27Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "How far ahead can a flotation plant see its silica",
+ "cover": "cover",
+ "order": [
+  "cover",
+  "answer",
+  "context",
+  "data",
+  "quality",
+  "leakage",
+  "setup",
+  "benchmark",
+  "replay",
+  "alarms",
+  "why",
+  "statement",
+  "app",
+  "registry",
+  "implications",
+  "limits",
+  "links",
+  "appendix"
+ ],
+ "sections": {
+  "s1": {
+   "description": "The question, the answer and why it matters",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "Data, cleaning and the leakage audit",
+   "start": "data"
+  },
+  "s3": {
+   "description": "An honest out-of-time benchmark",
+   "start": "setup"
+  },
+  "s4": {
+   "description": "Alarms and why the sensors don't travel",
+   "start": "alarms"
+  },
+  "s5": {
+   "description": "The control-room app and model registry",
+   "start": "app"
+  },
+  "s6": {
+   "description": "What it means, limits and links",
+   "start": "implications"
+  }
+ },
+ "faces": {
+  "space-grotesk": {
+   "family": "Space Grotesk",
+   "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"
+  },
+  "ibm-plex-sans": {
+   "family": "IBM Plex Sans",
+   "href": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap"
+  }
+ },
+ "designSystems": []
+}

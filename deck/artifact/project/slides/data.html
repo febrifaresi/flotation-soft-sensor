@@ -1,0 +1,20 @@
+<section id="data" class="light">
+<p class="eyebrow">Data and pipeline</p>
+<h2>One public dataset, and three problems hidden in its target</h2>
+<div class="two-w">
+<table class="tbl">
+<tr><th>What I found</th><th class="r">Hours</th><th>Treatment</th></tr>
+<tr><td>Silica changes inside the hour: a straight line between two lab results</td><td class="r">310</td><td>never a target</td></tr>
+<tr><td>Silica repeats the previous hour exactly, for 3 to 73 hours</td><td class="r">375</td><td>first hour kept, repeats dropped</td></tr>
+<tr><td>No data at all, 16–29 March</td><td class="r">318</td><td>excluded</td></tr>
+<tr><td>Every process sensor frozen</td><td class="r">4</td><td>excluded</td></tr>
+</table>
+<div class="side">
+<h3>The source</h3>
+<p class="body">“Quality Prediction in a Mining Process”, Kaggle, CC0: 737,453 rows × 24 columns from one Brazilian plant.</p>
+<h3>Raw → bronze → silver → gold</h3>
+<p class="body">Raw zip hashed; 1,171 duplicate rows flagged; 127 hourly features and targets for +0 to +6 h; 16 tests.</p>
+</div>
+</div>
+<aside>The interpolated hours are the dangerous ones: a target built from the next lab result has the answer baked in. The held values look like a lab system that kept reporting its last number. Neither is documented by the source.</aside>
+</section>

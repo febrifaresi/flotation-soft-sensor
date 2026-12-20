@@ -1,0 +1,15 @@
+<section id="registry" class="light">
+<p class="eyebrow">The product</p>
+<h2>Every month is a release, with its window, scores and reference data</h2>
+<table class="tbl">
+<tr><th>Release</th><th>Status</th><th>In service</th><th class="r">Training hours</th><th class="r">RMSE now: model vs last lab</th><th class="r">80% band hit</th></tr>
+<tr><td><b>v2017-05</b></td><td>retired</td><td>01 May – 31 May</td><td class="r">703</td><td class="r">0.79 vs 0.83</td><td class="r">84%</td></tr>
+<tr><td><b>v2017-06</b></td><td>retired</td><td>01 Jun – 30 Jun</td><td class="r">1,328</td><td class="r">0.67 vs 0.74</td><td class="r">84%</td></tr>
+<tr><td><b>v2017-07</b></td><td>retired</td><td>01 Jul – 31 Jul</td><td class="r">1,987</td><td class="r">0.77 vs 0.88</td><td class="r">78%</td></tr>
+<tr><td><b>v2017-08</b></td><td>retired</td><td>01 Aug – 31 Aug</td><td class="r">2,640</td><td class="r">0.74 vs 0.77</td><td class="r">78%</td></tr>
+<tr><td><b>v2017-09</b></td><td>retired</td><td>01 Sep – 09 Sep</td><td class="r">3,213</td><td class="r">0.78 vs 0.86</td><td class="r">78%</td></tr>
+<tr><td><b>v2017-09-10</b></td><td>candidate</td><td>10 Sep onward</td><td class="r">3,395</td><td class="r">–</td><td class="r">–</td></tr>
+</table>
+<p class="small" style="margin-top:40px">Each release stores seven joblib models (one per horizon), the conformal half-widths, the data hash, the library versions and decile tables the drift monitor compares new data against. Tests check that the saved files reproduce the benchmark exactly.</p>
+<aside>This is the MLOps part: nothing in the app is a precomputed lookup. The candidate release is trained on all data and would go into service next.</aside>
+</section>

@@ -1,0 +1,57 @@
+{
+ "split_date": "2017-07-01",
+ "results": [
+  {
+   "setup": "A",
+   "description": "20-s rows, incl. % Iron Concentrate, random split",
+   "r2": 0.9247984115732089,
+   "mae": 0.2234962802326165,
+   "n_train": 589962,
+   "n_test": 147491
+  },
+  {
+   "setup": "B",
+   "description": "20-s rows, random split",
+   "r2": 0.7109015450137808,
+   "mae": 0.4481281261239579,
+   "n_train": 589962,
+   "n_test": 147491
+  },
+  {
+   "setup": "C",
+   "description": "20-s rows, split in time",
+   "r2": -0.060556683577945414,
+   "mae": 0.9079818693609883,
+   "n_train": 430733,
+   "n_test": 306720
+  },
+  {
+   "setup": "D",
+   "description": "hourly, process only, random split",
+   "r2": 0.2996417737143018,
+   "mae": 0.6308519415481497,
+   "n_train": 2725,
+   "n_test": 682
+  },
+  {
+   "setup": "E",
+   "description": "hourly, process only, split in time",
+   "r2": -0.2457989649611667,
+   "mae": 0.9076903345099357,
+   "n_train": 1999,
+   "n_test": 1408,
+   "persistence_mae": 0.5298295454545454,
+   "persistence_r2": 0.30818911823677286
+  },
+  {
+   "setup": "F",
+   "description": "hourly, process + known lab results, split in time",
+   "r2": 0.370945473703128,
+   "mae": 0.5964462174992582,
+   "n_train": 1999,
+   "n_test": 1408,
+   "persistence_mae": 0.5298295454545454,
+   "persistence_r2": 0.30818911823677286
+  }
+ ]
+}
